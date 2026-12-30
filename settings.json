@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Survivalseru.aternos.me",
-    "port":29116,
+    "ip": "theshatteredsmp.aternos.me:52287",
+    "port":52287,
     "version": "1.20.1",
     "try-creative": false
   },
