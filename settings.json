@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "theshatteredsmp.aternos.me:52287",
+    "ip": "theshatteredsmp.aternos.me",
     "port":52287,
     "version": "1.20.1",
     "try-creative": false
